@@ -28,6 +28,10 @@ function App() {
         >
           Count is {count}
         </button>
+        <div style={{ marginTop: '20px', padding: '10px', border: '1px dashed #646cff', borderRadius: '8px' }}>
+          <p style={{ margin: '0 0 5px 0', fontSize: '0.9em', opacity: 0.8 }}>Value from .env:</p>
+          <code style={{ color: '#646cff', fontWeight: 'bold' }}>{import.meta.env.VITE_TEST_VALUE || 'Not Found'}</code>
+        </div>
       </section>
 
       <div className="ticks"></div>
